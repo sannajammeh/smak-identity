@@ -1,0 +1,2 @@
+/** @schema 2.11 */
+return Array.from({length:4},(_,i)=>({type:'path',name:'Cancellation wave',x:0,y:i*9,width:pencil.width,height:12,viewBox:[0,0,120,12],geometry:'M0 6 Q15 -4 30 6 T60 6 T90 6 T120 6',stroke:'#AB3A22',strokeWidth:1.6}));
