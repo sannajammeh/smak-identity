@@ -1,0 +1,908 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "hM8xG",
+      "name": "Brand Identity",
+      "children": [
+        {
+          "type": "frame",
+          "id": "MBNKM",
+          "x": 0,
+          "y": 0,
+          "name": "Smak — Identity proofs",
+          "width": 1440,
+          "height": 1000,
+          "fill": "$Paper",
+          "layout": "none",
+          "clip": true,
+          "children": [
+            {
+              "type": "text",
+              "id": "v9SH5",
+              "x": 44,
+              "y": 26,
+              "name": "Brand Identity",
+              "fill": "$Ink",
+              "fontFamily": "$Body",
+              "fontSize": 36,
+              "fontWeight": "700",
+              "letterSpacing": -1.5,
+              "content": "Brand Identity"
+            },
+            {
+              "type": "text",
+              "id": "RW92Y",
+              "x": 790,
+              "y": 45,
+              "name": "SMAK    /    VISUAL SYSTEM                                    01 — 06",
+              "fill": "$Ink",
+              "fontFamily": "$Label",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4,
+              "content": "SMAK    /    VISUAL SYSTEM                                    01 — 06"
+            },
+            {
+              "type": "text",
+              "id": "Xeu66",
+              "x": 44,
+              "y": 110,
+              "name": "01   Wordmark",
+              "fill": "$Ink",
+              "fontFamily": "$Label",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4,
+              "content": "01   Wordmark"
+            },
+            {
+              "type": "text",
+              "id": "qJBqa",
+              "x": 742,
+              "y": 110,
+              "name": "02   Monogram",
+              "fill": "$Ink",
+              "fontFamily": "$Label",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4,
+              "content": "02   Monogram"
+            },
+            {
+              "type": "text",
+              "id": "T7gyBb",
+              "x": 1088,
+              "y": 110,
+              "name": "03   Palette",
+              "fill": "$Ink",
+              "fontFamily": "$Label",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4,
+              "content": "03   Palette"
+            },
+            {
+              "type": "text",
+              "id": "I8ZfoD",
+              "x": 44,
+              "y": 540,
+              "name": "04   Typography",
+              "fill": "$Ink",
+              "fontFamily": "$Label",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4,
+              "content": "04   Typography"
+            },
+            {
+              "type": "text",
+              "id": "izP1T",
+              "x": 512,
+              "y": 540,
+              "name": "05   Packaging label",
+              "fill": "$Ink",
+              "fontFamily": "$Label",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4,
+              "content": "05   Pickup label"
+            },
+            {
+              "type": "text",
+              "id": "bxhSQ",
+              "x": 980,
+              "y": 540,
+              "name": "06   Digital",
+              "fill": "$Ink",
+              "fontFamily": "$Label",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "letterSpacing": 0.4,
+              "content": "06   In-app order"
+            },
+            {
+              "type": "frame",
+              "id": "FQAoI",
+              "x": 44,
+              "y": 142,
+              "name": "Primary lockup",
+              "width": 682,
+              "height": 364,
+              "stroke": "$Ink",
+              "strokeAlignment": "inner",
+              "fill": {
+                "type": "shader",
+                "enabled": true,
+                "url": "shaders/smak-paper.glsl",
+                "uniforms": {
+                  "u_color": "$Primary"
+                }
+              },
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "B3svkH",
+                  "name": "Wordmark",
+                  "fill": "$Paper",
+                  "fontFamily": "$Display",
+                  "fontSize": 190,
+                  "fontWeight": "normal",
+                  "letterSpacing": "$Tracking",
+                  "content": "Smak"
+                },
+                {
+                  "type": "script",
+                  "id": "BefFl",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Stock code pattern",
+                  "layoutPosition": "absolute",
+                  "width": 682,
+                  "height": 57,
+                  "scriptUri": "scripts/smak-scan.js",
+                  "inputs": {
+                    "color": "$Paper"
+                  }
+                },
+                {
+                  "type": "script",
+                  "id": "F3L688",
+                  "x": 0,
+                  "y": 307,
+                  "name": "Stock code pattern",
+                  "layoutPosition": "absolute",
+                  "width": 682,
+                  "height": 57,
+                  "scriptUri": "scripts/smak-scan.js",
+                  "inputs": {
+                    "color": "$Paper"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Msy0Q",
+              "x": 742,
+              "y": 142,
+              "name": "Monogram proof",
+              "width": 330,
+              "height": 364,
+              "stroke": "$Ink",
+              "strokeAlignment": "inner",
+              "fill": "$Secondary",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "path",
+                  "id": "cqQZM",
+                  "x": 45,
+                  "y": 62,
+                  "name": "Fluted seal",
+                  "layoutPosition": "absolute",
+                  "width": 240,
+                  "height": 240,
+                  "fill": "$Ink",
+                  "geometry": "M99.8 50l-0.05115 0.65125-0.15183 0.64749-0.2477 0.6402-0.33578 0.62975-0.41329 0.61674-0.47788 0.60188-0.52763 0.58603-0.56113 0.57009-0.57756 0.55501-0.57663 0.5417-0.55876 0.53104-0.52484 0.52378-0.4764 0.52051-0.41539 0.52166-0.34428 0.52744-0.26578 0.53785-0.1829 0.55262-0.0988 0.57129-0.0166 0.59318 0.0606 0.61738 0.12993 0.64288 0.18879 0.66849 0.235 0.693 0.26677 0.71516 0.28288 0.73376 0.28265 0.74766 0.26595 0.7559 0.23326 0.75769 0.18558 0.75245 0.12445 0.73992 0.05182 0.72005-0.02993 0.69317-0.11815 0.65985-0.20999 0.62093-0.3025 0.57758-0.39276 0.53113-0.47792 0.4831-0.55538 0.43515-0.62281 0.38897-0.67828 0.34627-0.72028 0.30866-0.74779 0.27764-0.76034 0.25447-0.75794 0.2402-0.74114 0.23553-0.71099 0.24083-0.66899 0.25611-0.61699 0.28099-0.5572 0.31472-0.49206 0.35619-0.42412 0.40396-0.35602 0.45631-0.29031 0.51132-0.22945 0.56687-0.17567 0.62079-0.13086 0.67089-0.09663 0.71507-0.07412 0.7514-0.06404 0.77815-0.06667 0.79392-0.08181 0.79767-0.10883 0.78877-0.14666 0.76701-0.19392 0.73267-0.24888 0.68646-0.30961 0.62956-0.37398 0.56351-0.43983 0.49028-0.50497 0.41205-0.56729 0.3313-0.62487 0.25059-0.67598 0.17253-0.71918 0.09972-0.75335 0.03457-0.77776-0.02071-0.792-0.06425-0.79611-0.09455-0.79042-0.11058-0.77568-0.11177-0.75289-0.09809-0.72334-0.07004-0.6885-0.02863-0.65001 0.02465-0.60955 0.08785-0.56885 0.15867-0.52951 0.23447-0.49309 0.31246-0.46093 0.38966-0.43415 0.46318-0.41362 0.53012-0.39993 0.58787-0.39336 0.63404-0.3939 0.66669-0.40125 0.68426-0.41488 0.68578-0.43396 0.67077-0.45752 0.63933-0.48447 0.59217-0.51355 0.53053-0.54353 0.45617-0.5732 0.37128-0.60137 0.27846-0.62701 0.18061-0.64924 0.08079-0.66736-0.01783-0.68091-0.11213-0.68963-0.19909-0.6935-0.27596-0.69276-0.34032-0.6878-0.39017-0.67924-0.42402-0.66784-0.44093-0.65443-0.44053-0.63997-0.42306-0.62537-0.38937-0.61158-0.34086-0.59941-0.27942-0.58959-0.20745-0.58272-0.12766-0.57917-0.0431-0.57917 0.0431-0.58272 0.12766-0.58959 0.20745-0.59941 0.27942-0.61158 0.34086-0.62537 0.38937-0.63997 0.42306-0.65443 0.44053-0.66784 0.44093-0.67924 0.42402-0.6878 0.39017-0.69276 0.34032-0.6935 0.27596-0.68963 0.19909-0.68091 0.11213-0.66736 0.01783-0.64924-0.08079-0.62701-0.18061-0.60137-0.27846-0.5732-0.37128-0.54353-0.45617-0.51355-0.53053-0.48447-0.59217-0.45752-0.63933-0.43396-0.67077-0.41488-0.68578-0.40125-0.68426-0.3939-0.66669-0.39336-0.63404-0.39993-0.58787-0.41362-0.53012-0.43415-0.46318-0.46093-0.38966-0.49309-0.31246-0.52951-0.23447-0.56885-0.15867-0.60955-0.08785-0.65001-0.02465-0.6885 0.02863-0.72334 0.07004-0.75289 0.09809-0.77568 0.11177-0.79042 0.11058-0.79611 0.09455-0.792 0.06425-0.77776 0.02071-0.75335-0.03457-0.71918-0.09972-0.67598-0.17253-0.62487-0.25059-0.56729-0.3313-0.50497-0.41205-0.43983-0.49028-0.37398-0.56351-0.30961-0.62956-0.24888-0.68646-0.19392-0.73267-0.14666-0.76701-0.10883-0.78877-0.08181-0.79767-0.06667-0.79392-0.06404-0.77815-0.07412-0.7514-0.09663-0.71507-0.13086-0.67089-0.17567-0.62079-0.22945-0.56687-0.29031-0.51132-0.35602-0.45631-0.42412-0.40396-0.49206-0.35619-0.5572-0.31472-0.61699-0.28099-0.66899-0.25611-0.71099-0.24083-0.74114-0.23553-0.75794-0.2402-0.76034-0.25447-0.74779-0.27764-0.72028-0.30866-0.67828-0.34627-0.62281-0.38897-0.55538-0.43515-0.47792-0.4831-0.39276-0.53113-0.3025-0.57758-0.20999-0.62093-0.11815-0.65985-0.02993-0.69317 0.05182-0.72005 0.12445-0.73992 0.18558-0.75245 0.23326-0.75769 0.26595-0.7559 0.28265-0.74766 0.28288-0.73376 0.26677-0.71516 0.235-0.693 0.18879-0.66849 0.12993-0.64288 0.0606-0.61738-0.0166-0.59318-0.0988-0.57129-0.1829-0.55262-0.26578-0.53785-0.34428-0.52744-0.41539-0.52166-0.4764-0.52051-0.52484-0.52378-0.55876-0.53104-0.57663-0.5417-0.57756-0.55501-0.56113-0.57009-0.52763-0.58603-0.47788-0.60188-0.41329-0.61674-0.33578-0.62975-0.2477-0.6402-0.15183-0.64749-0.05115-0.65125 0.05115-0.65125 0.15183-0.64749 0.2477-0.6402 0.33578-0.62975 0.41329-0.61674 0.47788-0.60188 0.52763-0.58603 0.56113-0.57009 0.57756-0.55501 0.57663-0.5417 0.55876-0.53104 0.52484-0.52378 0.4764-0.52051 0.41539-0.52166 0.34428-0.52744 0.26578-0.53785 0.1829-0.55262 0.0988-0.57129 0.0166-0.59318-0.0606-0.61738-0.12993-0.64288-0.18879-0.66849-0.235-0.693-0.26677-0.71516-0.28288-0.73376-0.28265-0.74766-0.26595-0.7559-0.23326-0.75769-0.18558-0.75245-0.12445-0.73992-0.05182-0.72005 0.02993-0.69317 0.11815-0.65985 0.20999-0.62093 0.3025-0.57758 0.39276-0.53113 0.47792-0.4831 0.55538-0.43515 0.62281-0.38897 0.67828-0.34627 0.72028-0.30866 0.74779-0.27764 0.76034-0.25447 0.75794-0.2402 0.74114-0.23553 0.71099-0.24083 0.66899-0.25611 0.61699-0.28099 0.5572-0.31472 0.49206-0.35619 0.42412-0.40396 0.35602-0.45631 0.29031-0.51132 0.22945-0.56687 0.17567-0.62079 0.13086-0.67089 0.09663-0.71507 0.07412-0.7514 0.06404-0.77815 0.06667-0.79392 0.08181-0.79767 0.10883-0.78877 0.14666-0.76701 0.19392-0.73267 0.24888-0.68646 0.30961-0.62956 0.37398-0.56351 0.43983-0.49028 0.50497-0.41205 0.56729-0.3313 0.62487-0.25059 0.67598-0.17253 0.71918-0.09972 0.75335-0.03457 0.77776 0.02071 0.792 0.06425 0.79611 0.09455 0.79042 0.11058 0.77568 0.11177 0.75289 0.09809 0.72334 0.07004 0.6885 0.02863 0.65001-0.02465 0.60955-0.08785 0.56885-0.15867 0.52951-0.23447 0.49309-0.31246 0.46093-0.38966 0.43415-0.46318 0.41362-0.53012 0.39993-0.58787 0.39336-0.63404 0.3939-0.66669 0.40125-0.68426 0.41488-0.68578 0.43396-0.67077 0.45752-0.63933 0.48447-0.59217 0.51355-0.53053 0.54353-0.45617 0.5732-0.37128 0.60137-0.27846 0.62701-0.18061 0.64924-0.08079 0.66736 0.01783 0.68091 0.11213 0.68963 0.19909 0.6935 0.27596 0.69276 0.34032 0.6878 0.39017 0.67924 0.42402 0.66784 0.44093 0.65443 0.44053 0.63997 0.42306 0.62537 0.38937 0.61158 0.34086 0.59941 0.27942 0.58959 0.20745 0.58272 0.12766 0.57917 0.0431 0.57917-0.0431 0.58272-0.12766 0.58959-0.20745 0.59941-0.27942 0.61158-0.34086 0.62537-0.38937 0.63997-0.42306 0.65443-0.44053 0.66784-0.44093 0.67924-0.42402 0.6878-0.39017 0.69276-0.34032 0.6935-0.27596 0.68963-0.19909 0.68091-0.11213 0.66736-0.01783 0.64924 0.08079 0.62701 0.18061 0.60137 0.27846 0.5732 0.37128 0.54353 0.45617 0.51355 0.53053 0.48447 0.59217 0.45752 0.63933 0.43396 0.67077 0.41488 0.68578 0.40125 0.68426 0.3939 0.66669 0.39336 0.63404 0.39993 0.58787 0.41362 0.53012 0.43415 0.46318 0.46093 0.38966 0.49309 0.31246 0.52951 0.23447 0.56885 0.15867 0.60955 0.08785 0.65001 0.02465 0.6885-0.02863 0.72334-0.07004 0.75289-0.09809 0.77568-0.11177 0.79042-0.11058 0.79611-0.09455 0.792-0.06425 0.77776-0.02071 0.75335 0.03457 0.71918 0.09972 0.67598 0.17253 0.62487 0.25059 0.56729 0.3313 0.50497 0.41205 0.43983 0.49028 0.37398 0.56351 0.30961 0.62956 0.24888 0.68646 0.19392 0.73267 0.14666 0.76701 0.10883 0.78877 0.08181 0.79767 0.06667 0.79392 0.06404 0.77815 0.07412 0.7514 0.09663 0.71507 0.13086 0.67089 0.17567 0.62079 0.22945 0.56687 0.29031 0.51132 0.35602 0.45631 0.42412 0.40396 0.49206 0.35619 0.5572 0.31472 0.61699 0.28099 0.66899 0.25611 0.71099 0.24083 0.74114 0.23553 0.75794 0.2402 0.76034 0.25447 0.74779 0.27764 0.72028 0.30866 0.67828 0.34627 0.62281 0.38897 0.55538 0.43515 0.47792 0.4831 0.39276 0.53113 0.3025 0.57758 0.20999 0.62093 0.11815 0.65985 0.02993 0.69317-0.05182 0.72005-0.12445 0.73992-0.18558 0.75245-0.23326 0.75769-0.26595 0.7559-0.28265 0.74766-0.28288 0.73376-0.26677 0.71516-0.235 0.693-0.18879 0.66849-0.12993 0.64288-0.0606 0.61738 0.0166 0.59318 0.0988 0.57129 0.1829 0.55262 0.26578 0.53785 0.34428 0.52744 0.41539 0.52166 0.4764 0.52051 0.52484 0.52378 0.55876 0.53104 0.57663 0.5417 0.57756 0.55501 0.56113 0.57009 0.52763 0.58603 0.47788 0.60188 0.41329 0.61674 0.33578 0.62975 0.2477 0.6402 0.15183 0.64749z",
+                  "viewBox": [
+                    0,
+                    0,
+                    100,
+                    100
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "nh6xj",
+                  "name": "Initial",
+                  "fill": "$Accent",
+                  "fontFamily": "$Display",
+                  "fontSize": 158,
+                  "fontWeight": "normal",
+                  "content": "S"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "JjMDG",
+              "x": 1088,
+              "y": 142,
+              "name": "Color roles",
+              "width": 308,
+              "height": 364,
+              "stroke": "$Ink",
+              "strokeWidth": 1.5,
+              "strokeAlignment": "inner",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "z7ffb",
+                  "name": "Primary swatch",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$Primary",
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aUkHI",
+                      "name": "Primary",
+                      "fill": "$Paper",
+                      "fontFamily": "$Label",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.4,
+                      "content": "Primary     /  Chili oil"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wChzb",
+                  "name": "Secondary swatch",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$Secondary",
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "c6Acd",
+                      "name": "Secondary",
+                      "fill": "$Ink",
+                      "fontFamily": "$Label",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.4,
+                      "content": "Secondary   /  Gari"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CQV66",
+                  "name": "Accent swatch",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$Ink",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "fill": "$Accent",
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "kKsbR",
+                      "name": "Accent",
+                      "fill": "$Ink",
+                      "fontFamily": "$Label",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.4,
+                      "content": "Accent      /  Makrut lime"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "v5fYx",
+                  "name": "Paper swatch",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "stroke": "$Ink",
+                  "strokeWidth": {
+                    "top": 1
+                  },
+                  "fill": "$Paper",
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pFcmo",
+                      "name": "Paper",
+                      "fill": "$Ink",
+                      "fontFamily": "$Label",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.4,
+                      "content": "Paper       /  Rice"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aWRO6",
+                  "name": "Ink swatch",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$Ink",
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uwqs5",
+                      "name": "Ink",
+                      "fill": "$Paper",
+                      "fontFamily": "$Label",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.4,
+                      "content": "Ink         /  Aubergine"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "j7enTw",
+              "x": 44,
+              "y": 572,
+              "name": "Type specimens",
+              "width": 452,
+              "height": 384,
+              "stroke": "$Ink",
+              "strokeWidth": 1.5,
+              "strokeAlignment": "inner",
+              "fill": "$Paper",
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "M9VtEV",
+                  "x": 26,
+                  "y": 22,
+                  "name": "Aa Æøå",
+                  "fill": "$Ink",
+                  "fontFamily": "$Display",
+                  "fontSize": 92,
+                  "fontWeight": "normal",
+                  "letterSpacing": -1,
+                  "content": "Aa Æøå"
+                },
+                {
+                  "type": "text",
+                  "id": "JQZUO",
+                  "x": 30,
+                  "y": 137,
+                  "name": "Display",
+                  "fill": "$Ink",
+                  "fontFamily": "$Label",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.4,
+                  "content": "Display"
+                },
+                {
+                  "type": "frame",
+                  "id": "MruXd",
+                  "x": 30,
+                  "y": 182,
+                  "name": "Rule",
+                  "width": 392,
+                  "height": 1,
+                  "fill": "$Ink",
+                  "layout": "none"
+                },
+                {
+                  "type": "text",
+                  "id": "NCzS3",
+                  "x": 30,
+                  "y": 205,
+                  "name": "Fresh bread, warm butter.",
+                  "fill": "$Ink",
+                  "fontFamily": "$Body",
+                  "fontSize": 28,
+                  "fontWeight": "600",
+                  "letterSpacing": -1,
+                  "content": "Fersk thaibasilikum"
+                },
+                {
+                  "type": "text",
+                  "id": "qCRAU",
+                  "x": 30,
+                  "y": 254,
+                  "name": "Baked in Oslo every morning.\nPick up a loaf from 8 am.",
+                  "fill": "$Ink",
+                  "fontFamily": "$Body",
+                  "fontSize": 19,
+                  "fontWeight": "normal",
+                  "content": "Stek bladene raskt i wok med chili,\nhvitløk og en skvett fiskesaus."
+                },
+                {
+                  "type": "text",
+                  "id": "VneKf",
+                  "x": 30,
+                  "y": 338,
+                  "name": "Body",
+                  "fill": "$Ink",
+                  "fontFamily": "$Label",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.4,
+                  "content": "Body"
+                },
+                {
+                  "type": "text",
+                  "id": "qgMSJ",
+                  "x": 308,
+                  "y": 338,
+                  "name": "Label",
+                  "fill": "$Ink",
+                  "fontFamily": "$Label",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.4,
+                  "content": "Label"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "B1hgid",
+              "x": 512,
+              "y": 572,
+              "name": "Pickup bag",
+              "width": 452,
+              "height": 384,
+              "fill": "$Ink",
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "path",
+                  "id": "HsRV5",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Ribbon 1",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "ITym9",
+                  "x": 0,
+                  "y": 38,
+                  "name": "Ribbon 2",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "wqEzg",
+                  "x": 0,
+                  "y": 76,
+                  "name": "Ribbon 3",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "lhkuF",
+                  "x": 0,
+                  "y": 114,
+                  "name": "Ribbon 4",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "j9lYo",
+                  "x": 0,
+                  "y": 152,
+                  "name": "Ribbon 5",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "yuQzy",
+                  "x": 0,
+                  "y": 190,
+                  "name": "Ribbon 6",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "KSoFS",
+                  "x": 0,
+                  "y": 228,
+                  "name": "Ribbon 7",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "mNKKG",
+                  "x": 0,
+                  "y": 266,
+                  "name": "Ribbon 8",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "l5vR0r",
+                  "x": 0,
+                  "y": 304,
+                  "name": "Ribbon 9",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "path",
+                  "id": "EL1Zf",
+                  "x": 0,
+                  "y": 342,
+                  "name": "Ribbon 10",
+                  "width": 452,
+                  "height": 40,
+                  "stroke": "$Secondary",
+                  "strokeWidth": 16,
+                  "geometry": "M0 20q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0q28-32 56 0t57 0",
+                  "viewBox": [
+                    0,
+                    0,
+                    452,
+                    40
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Tp3CX",
+                  "x": 78,
+                  "y": 65,
+                  "name": "Pickup label",
+                  "rotation": 7,
+                  "width": 296,
+                  "height": 254,
+                  "stroke": "$Ink",
+                  "strokeWidth": 2,
+                  "strokeAlignment": "inner",
+                  "fill": {
+                    "type": "shader",
+                    "enabled": true,
+                    "url": "shaders/smak-paper.glsl",
+                    "uniforms": {
+                      "u_color": "$Accent"
+                    }
+                  },
+                  "cornerRadius": 6,
+                  "layout": "vertical",
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    0,
+                    32,
+                    0
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Pda91",
+                      "name": "OSLO BAKERI",
+                      "fill": "$Ink",
+                      "fontFamily": "$Label",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.4,
+                      "content": "SMAK   /   HENTENUMMER"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uBX66",
+                      "name": "Wordmark",
+                      "fill": "$Ink",
+                      "fontFamily": "$Display",
+                      "fontSize": 82,
+                      "fontWeight": "normal",
+                      "letterSpacing": -1,
+                      "content": "047"
+                    },
+                    {
+                      "type": "text",
+                      "id": "v12Jn",
+                      "name": "SURDEIG   /   750 G",
+                      "fill": "$Ink",
+                      "fontFamily": "$Label",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.4,
+                      "content": "TØYEN    •    16:30"
+                    },
+                    {
+                      "type": "script",
+                      "id": "mjKHB",
+                      "x": 34,
+                      "y": 208,
+                      "name": "Pickup code pattern",
+                      "layoutPosition": "absolute",
+                      "width": 228,
+                      "height": 26,
+                      "scriptUri": "scripts/smak-scan.js",
+                      "inputs": {
+                        "color": "$Ink"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SMf7h",
+              "x": 980,
+              "y": 572,
+              "name": "Ordering card",
+              "width": 416,
+              "height": 384,
+              "stroke": "$Ink",
+              "strokeAlignment": "inner",
+              "fill": "$Ink",
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QXzYn",
+                  "x": 28,
+                  "y": 22,
+                  "name": "Wordmark",
+                  "fill": "$Secondary",
+                  "fontFamily": "$Display",
+                  "fontSize": 38,
+                  "fontWeight": "normal",
+                  "letterSpacing": -1.6,
+                  "content": "Smak"
+                },
+                {
+                  "type": "text",
+                  "id": "qVQIT",
+                  "x": 192,
+                  "y": 38,
+                  "name": "OSLO, NO",
+                  "fill": "$Paper",
+                  "fontFamily": "$Label",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.4,
+                  "content": "UMAMI MARKET  /  TØYEN"
+                },
+                {
+                  "type": "text",
+                  "id": "Gjhbl",
+                  "x": 28,
+                  "y": 101,
+                  "name": "Saturday\nsourdough",
+                  "fill": "$Paper",
+                  "fontFamily": "$Display",
+                  "fontSize": "$Headline",
+                  "fontWeight": "normal",
+                  "letterSpacing": -1.6,
+                  "lineHeight": 1.04,
+                  "content": "Yuzu\nkosho"
+                },
+                {
+                  "type": "text",
+                  "id": "In6hc",
+                  "x": 28,
+                  "y": 219,
+                  "name": "Pick up this Saturday from 8 to 11 am.",
+                  "fill": "$Paper",
+                  "fontFamily": "$Body",
+                  "fontSize": 17,
+                  "fontWeight": "normal",
+                  "content": "Grønn chili og yuzuskall  •  60 g"
+                },
+                {
+                  "type": "frame",
+                  "id": "r0EuPt",
+                  "x": 28,
+                  "y": 294,
+                  "name": "Order button",
+                  "width": 360,
+                  "height": 60,
+                  "fill": "$Accent",
+                  "cornerRadius": "$Radius",
+                  "gap": 80,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nKAXG",
+                      "name": "Reserve a loaf",
+                      "fill": "$Ink",
+                      "fontFamily": "$Body",
+                      "fontSize": 18,
+                      "fontWeight": "700",
+                      "content": "Legg i kurv · 89 kr"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "ZA7Ut",
+                      "name": "Continue",
+                      "width": 24,
+                      "height": 24,
+                      "library": "lucide",
+                      "icon": "arrow-right",
+                      "fill": "$Ink"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Screens"
+    }
+  ],
+  "variables": {
+    "Primary": {
+      "type": "color",
+      "value": "#D52413"
+    },
+    "Ink": {
+      "type": "color",
+      "value": "#181335"
+    },
+    "Paper": {
+      "type": "color",
+      "value": "#FFFAEB"
+    },
+    "Secondary": {
+      "type": "color",
+      "value": "#FFBBD5"
+    },
+    "Accent": {
+      "type": "color",
+      "value": "#E4FA54"
+    },
+    "Display": {
+      "type": "string",
+      "value": "Caprasimo"
+    },
+    "Body": {
+      "type": "string",
+      "value": "DM Sans"
+    },
+    "Label": {
+      "type": "string",
+      "value": "Geist Mono"
+    },
+    "Radius": {
+      "type": "number",
+      "value": 28
+    },
+    "Tracking": {
+      "type": "number",
+      "value": -3
+    },
+    "Headline": {
+      "type": "number",
+      "value": 47
+    }
+  },
+  "fileToken": "31c7a2e1-9c58-4be7-860c-17e5899f6d9a"
+}
