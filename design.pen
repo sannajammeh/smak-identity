@@ -2650,9 +2650,9 @@
               "y": 100,
               "name": "Editorial wordmark",
               "fill": "#AB3A22",
-              "fontFamily": "Bodoni Moda",
+              "fontFamily": "Fugaz One",
               "fontSize": 137,
-              "fontWeight": "600",
+              "fontWeight": "400",
               "letterSpacing": -8,
               "content": "SmaksPort."
             },
@@ -2754,14 +2754,13 @@
                 {
                   "type": "text",
                   "id": "ZDspS",
-                  "x": 69,
-                  "y": 28,
+                  "x": 61.109968174104324,
+                  "y": 14.971285643374813,
                   "name": "Postal initial",
                   "fill": "#AB3A22",
-                  "fontFamily": "Bodoni Moda",
-                  "fontSize": 99,
-                  "fontWeight": "600",
-                  "fontStyle": "italic",
+                  "fontFamily": "Fugaz One",
+                  "fontSize": 120,
+                  "fontWeight": "400",
                   "content": "S"
                 },
                 {
@@ -2819,7 +2818,7 @@
               "y": 533,
               "name": "Tasting title",
               "fill": "#301C24",
-              "fontFamily": "Bodoni Moda",
+              "fontFamily": "Momo Trust Display",
               "fontSize": 54,
               "fontWeight": "normal",
               "letterSpacing": -2,
@@ -2863,9 +2862,9 @@
                   "y": 30,
                   "name": "Market signature",
                   "fill": "#FFF4DD",
-                  "fontFamily": "Bodoni Moda",
+                  "fontFamily": "Fugaz One",
                   "fontSize": 34,
-                  "fontWeight": "normal",
+                  "fontWeight": "400",
                   "letterSpacing": -2,
                   "content": "SmaksPort"
                 },
@@ -5876,5 +5875,11 @@
       "value": "#FFF4DD"
     }
   },
-  "fileToken": "31c7a2e1-9c58-4be7-860c-17e5899f6d9a"
+  "fileToken": "31c7a2e1-9c58-4be7-860c-17e5899f6d9a",
+  "fonts": [
+    {
+      "name": "Momo Trust Display",
+      "url": "MomoTrustDisplay-Regular.ttf"
+    }
+  ]
 }
